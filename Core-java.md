@@ -77,5 +77,59 @@ Can a class be declared as protected?
 The protected access modifier cannot be applied to class and interfaces. Methods, fields can be declared protected, however methods and fields in a interface cannot be declared protected.   
 
 What is the access scope of a protected method?  
-A protected method can be accessed by the classes within the same package or by the subclasses of the class in any package.   
+A protected method can be accessed by the classes within the same package or by the subclasses of the class in any package.  
+ 
+What is the purpose of declaring a variable as final?  
+A final variable's value can't be changed. final variables should be initialized before using them.   
+   
+What is the impact of declaring a method as final?  
+A method declared as final can't be overridden. A sub-class can't have the same method signature with a different implementation.      
 
+I don't want my class to be inherited by any other class. What should i do?   
+You should declared your class as final. But you can't define your class as final, if it is an abstract class. A class declared as final can't be extended by any other class.   
+    
+Can you give few examples of final classes defined in Java API?    
+java.lang.String, java.lang.Math are final classes.     
+  
+How is final different from finally and finalize()?   
+final is a modifier which can be applied to a class or a method or a variable. final class can't be inherited, final method can't be overridden and final variable can't be changed.   
+finalize() is a method of Object class which will be executed by the JVM just before garbage collecting object to give a final chance for resource releasing activity.   
+finally is an exception handling code section which gets executed whether an exception is raised or not by the try block code segment.  
+
+   
+Can a class be declared as static?   
+We can not declare top level class as static, but only inner class can be declared static.    
+
+
+When will you define a method as static?  
+When a method needs to be accessed even before the creation of the object of the class then we should declare the method as static.  
+  
+What are the restriction imposed on a static method or a static block of code?  
+Static method can call only other static methods and static variables defined in the class. A static method should not refer to instance variables without creating an instance and cannot use "this" operator to refer the instance.  
+
+I want to print "Hello" even before main() is executed. How will you archive that?      
+Print the statement inside a static block of code. Static blocks get executed when the class gets loaded into the memory and even before the creation of an object.   
+   
+What is the importance of static variable?  
+static variables are class level variables where all objects of the class refer to the same variable. If one object changes the value then the change gets reflected in all the objects.   
+  
+Can we declare a static variable inside a method?  
+Static variables are class level variables and they can't be declared inside a method. If declared, the class will not compile.        
+ 
+What is an Abstract Class and what is it's purpose?   
+A Class which doesn't provide complete implementation is defined as an abstract class.The purpose of abstract classes is to function as base classes which can be extended by sub classes to create a full implementation.   
+
+Can a abstract class be declared final?  
+Not possible. An abstract class without being inherited is of no use and hence will result in compile time error.  
+  
+What is use of a abstract variable?  
+Variables can't be declared as abstract. only classes and methods can be declared as abstract.  
+
+ Can you create an object of an abstract class?  
+Not possible. Abstract classes can't be instantiated.  
+
+ Can a abstract class be defined without any abstract methods?  
+Yes it's possible. This is basically to avoid instance creation of the class.   
+ 
+Class C implements Interface I containing method m1 and m2 declarations. Class C has provided implementation for method m2. Can i create an object of Class C?   
+No not possible. Class C should provide implementation for all the methods in the Interface I. Since Class C didn't provide implementation for m1 method, it has to be declared as abstract. Abstract classes can't be instantiated. 
