@@ -178,6 +178,63 @@ Externalizable is an Interface that extends Serializable Interface. And sends da
 What modifiers are allowed for methods in an Interface?   
 Only public and abstract modifiers are allowed for methods in interfaces.   
 
-What is a local, member and a class variable?   
+What is a local, member and a class variable?      
+Variables declared within a method are "local" variables.   
+Variables declared within the class i.e not within any methods are "member" variables    
+Variables declared within the class i.e not within any methods and are defined as "static" are class variables.    
+
+What is an abstract method?   
+An abstract method is a method whose implementation is deferred to a subclass.    
+  
+What value does read() return when it has reached the end of a file?    
+The read() method returns -1 when it has reached the end of a file.   
+
+Can a Byte [object be cas](http://www.w3processing.com/index.php?subMenuLoad=java/oop/ObjectCasting.php)t to a double value?     
+No, an object cannot be cast to a primitive value.       
+
+What is the difference between a static and a non-static inner class?   
+A non-static inner class may have object instances that are associated with instances of the class's outer class. A static inner class does not have any object instances.   
+
+What is an object's lock and which object's have locks?    
+An object's lock is a mechanism that is used by multiple threads to obtain synchronized access to the object. A thread may execute a synchronized method of an object only after it has acquired the object's lock. All objects and classes have locks. A class's lock is acquired on the class's Class object.   
+
+What is the % operator?
+It is referred to as the modulo or remainder operator.     
+
+When can an object reference be cast to an interface reference?
+An object reference be cast to an interface reference when the object implements the referenced interface.  
+
+Which class is extended by all other classes?    
+The Object class is extended by all other classes.    
+
+Which non-Unicode letter characters may be used as the first character of an identifier?    
+The non-Unicode letter characters $ and _ may appear as the first character of an identifier    
+
+What restrictions are placed on method overloading?    
+Two methods may not have the same name and argument list but different return types.   
+
+What is casting?   
+There are two types of casting, casting between primitive numeric types and casting between object references. Casting between numeric types is used to convert larger values, such as double values, to smaller values, such as byte values. Casting between object references is used to refer to an object by a compatible class, interface, or array type reference.   
+ 
+If a variable is declared as private, where may the variable be accessed?   
+A private variable may only be accessed within the class in which it is declared.   
+
+What is Downcasting ?   
+Downcasting is assigning parent class reference object to the sub class which is not allowed in Java.However, if you do downcasting, there will not be any compiler error. But, there will be runtime exception java.lang.ClassCastException. 
+
+   
+What modifiers may be used with an inner class that is a member of an outer class?    
+A (non-local) inner class may be declared as public, protected, private, static, final, or abstract.   
+
+How many bits are used to represent Unicode, ASCII, UTF-16, and UTF-8 characters?   
+Unicode requires 16 bits and ASCII require 7 bits Although the ASCII character set uses only 7 bits, it is usually represented as 8 bits.     
+Unicode Transformation Format UTF-8 represents characters using 8, 16, and 18 bit patterns.    
+Unicode Transformation FormatUTF-16 uses 16-bit and larger bit patterns.   
+
+What restrictions are placed on the location of a package statement within a source code file?    
+A package statement must appear as the first line in a source code file (excluding blank lines and comments).   
+
+What is a native method?   
+A native method is a method that is implemented in a language other than Java.   
 
  
