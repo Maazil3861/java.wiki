@@ -133,3 +133,51 @@ Yes it's possible. This is basically to avoid instance creation of the class.
  
 Class C implements Interface I containing method m1 and m2 declarations. Class C has provided implementation for method m2. Can i create an object of Class C?   
 No not possible. Class C should provide implementation for all the methods in the Interface I. Since Class C didn't provide implementation for m1 method, it has to be declared as abstract. Abstract classes can't be instantiated. 
+     
+Can a method inside a Interface be declared as final?   
+No not possible. Doing so will result in compilation error. public and abstract are the only applicable modifiers for method declaration in an interface.
+   
+  
+Can an Interface implement another Interface?  
+Interfaces doesn't provide implementation hence a interface cannot implement another interface.   
+ 
+Can an Interface extend another Interface?  
+Yes an Interface can inherit another Interface, for that matter an Interface can extend more than one Interface.  
+
+Can a Class extend more than one Class?  
+Not possible. A Class can extend only one class but can implement any number of Interfaces.  
+
+ Why is an Interface be able to extend more than one Interface but a Class can't extend more than one Class?    
+Basically Java doesn't allow multiple inheritance, so a Class is restricted to extend only one Class. But an Interface is a pure abstraction model and doesn't have inheritance hierarchy like classes So an Interface is allowed to extend more than one Interface.    
+  
+Can an Interface be final?   
+Not possible. Doing so so will result in compilation error.  
+  
+Can a class be defined inside an Interface?  
+Yes it's possible.     
+
+
+Can an Interface be defined inside a class?    
+Yes it's possible.  
+ 
+What is a Marker Interface?   
+ Marker Interface in java is an interface with no fields or methods within it. It is used to convey to the JVM that the class implementing an interface of this category will have some special behavior. Hence, an empty interface in java is called a marker interface.   
+
+Which object oriented Concept is achieved by using overloading and overriding?   
+Polymorphism 
+
+Why does Java not support operator overloading?  
+ because it's just a choice made by its creators who wanted to keep the language more simple .Operator overloading makes the code very difficult to read and maintain.  
+  
+Can we define private and protected modifiers for variables in interfaces?  
+No.   
+
+What is Externalizable?   
+Externalizable is an Interface that extends Serializable Interface. And sends data into Streams in Compressed Format. It has two methods, writeExternal(ObjectOuput out) and readExternal(ObjectInput in)    
+
+What modifiers are allowed for methods in an Interface?   
+Only public and abstract modifiers are allowed for methods in interfaces.   
+
+What is a local, member and a class variable?   
+
+ 
