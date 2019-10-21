@@ -236,5 +236,16 @@ A package statement must appear as the first line in a source code file (excludi
 
 What is a native method?   
 A native method is a method that is implemented in a language other than Java.   
-
  
+What are order of precedence and  associativity, and how are they used?    
+Order of precedence determines the order in which operators are evaluated in expressions. Associatity determines whether an expression is evaluated left-to-right or right-to-left.      
+
+Can an anonymous class be declared as implementing an interface and extending a class?    
+An anonymous class may implement an interface or extend a super class, but may not be declared to do both.   
+
+What is the range of the char type?   
+The range of the char type is 0 to 216 - 1 (i.e. 0 to 65535.)   
+
+What is the range of the short type?   
+The range of the short type is -(215)  to 215 - 1. (i.e. -32,768 to 32,767)   
+
