@@ -2,7 +2,7 @@
  Ans:-Java is a platform independent language.      
   
 2)What do you mean by platform independence?     
-Ans:-Whenever, a program is written in JAVA, the javac compiles it.As result of the JAVA compiler is the .class file or the bytecode and not the machine native code.The bytecode generated is a non-executable code and needs an interpreter to execute on a machine. This interpreter is the JVM and thus the Bytecode is executed by the JVM.In the case of Java, it is the  Bytecode that makes it platform independent.       
+Ans:-Whenever, a program is written in JAVA, the javac compiles it.As result of the JAVA compiler is the .class file or the bytecode file created and it is not the machine native code.The bytecode generated is a non-executable code and needs an interpreter to execute on a machine. This interpreter is the JVM and thus the Bytecode is executed by the JVM. In the case of Java, it is the  Bytecode that makes it platform independent.       
   
 3)What is a JVM?    
 Ans:-JVM is Java Virtual Machine which is a run time environment for the compiled java class files.     
