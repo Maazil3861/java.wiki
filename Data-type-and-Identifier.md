@@ -1,3 +1,17 @@
+Default value of data type  
+byte, short, int 0   
+
+long 0L  
+
+float 0.0f   
+
+double 0.0d   
+
+char ‘\u0000’   
+
+String null  
+
+boolean false  
 What are the primitive data types in Java ?   
 There are eight primitive data types.   
 
